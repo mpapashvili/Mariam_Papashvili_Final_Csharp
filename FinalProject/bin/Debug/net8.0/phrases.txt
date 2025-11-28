@@ -1,0 +1,10 @@
+1|Wie geht es dir?|How are you?|German|A1
+2|Wo ist der Bahnhof?|Where is the train station?|German|A2
+3|Ich hätte gern einen Kaffee.|I would like a coffee.|German|A2
+4|Wie spät ist es?|What time is it?|German|A1
+5|Wo ist die Toilette?|Where is the toilet?|German|A1
+6|Как дела?|How are you?|Russian|A1
+7|Где вокзал?|Where is the train station?|Russian|A2
+8|Мне, пожалуйста, кофе.|I would like a coffee.|Russian|A2
+9|Который час?|What time is it?|Russian|A1
+10|Где туалет?|Where is the toilet?|Russian|A1
